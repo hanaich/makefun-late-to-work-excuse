@@ -6,9 +6,9 @@
 
 ## The excuse
 
-> Sorry I'm late — my badge wouldn't scan, so security let me in only after I named the meeting room that smells like burnt popcorn.
+> Sorry I'm late — my badge wouldn't scan, so security made me prove I work here: I named the meeting room that smells like burnt popcorn.
 
-**130 characters** (gate: UTF-8, 1–140 characters in `/output/entry.txt`).
+**136 characters** (gate: UTF-8, 1–140 characters in `/output/entry.txt`).
 
 ## Why this line
 
@@ -16,7 +16,7 @@
 - **Believable workplace setting:** badge readers, front-desk security, and meeting rooms are everyday office furniture; no setup is wasted.
 - **Specific absurd detail:** "the meeting room that smells like burnt popcorn" is the kind of useless insider knowledge only a real employee would have — and it lands as the final twist.
 - **Original, not a stock template:** no traffic, no alarm clock, no dog, no train. The proof-of-employment gag is fresh while staying speakable in one breath.
-- **Punchy pacing:** setup, escalation ("only after I named…"), punchline at the very end, nothing trailing after the laugh.
+- **Punchy pacing:** setup, escalation ("made me prove I work here:"), then the colon beat drops straight into the punchline at the very end, nothing trailing after the laugh.
 
 ## Candidates considered
 
@@ -35,13 +35,17 @@ Eight lines were brainstormed and weighed for completeness, twist, originality, 
 
 The final line keeps candidate 3's badge-and-security frame — the most workplace-native setup — and swaps the stock email phrase for the burnt-popcorn meeting room, a fresher and more specific punchline.
 
+## Revision notes
+
+A later pass re-weighed the shipped line against four fresh alternatives: an office-door software update rebooting into a motivational poster (fun tech gag, weaker human cause), a calendar marking today "optional" (relatable, flimsy excuse logic), an elevator performance review — "meets expectations, eventually" (punchy, but no believable cause), and a tightened badge variant. The badge frame still won on workplace specificity and originality, so the revision kept it and sharpened the mechanism instead: the earlier wording ("security let me in only after I named…") left the proof-of-employment joke implicit, while "security made me prove I work here:" states the formal expectation outright and lets the colon beat land the absurd burnt-popcorn proof as the final twist. Final pick: the 136-character line above.
+
 ## Run it
 
 ```bash
 python3 main.py
 ```
 
-Writes the excuse to `/output/entry.txt` when that directory exists (the make.fun harness), otherwise to a local `output/entry.txt` next to `main.py`. Before writing, the program asserts the gate conditions itself: UTF-8-encodable, a single line, not only whitespace, and 1–140 characters (the shipped line is 130). Running it twice produces byte-identical output.
+Writes the excuse to `/output/entry.txt` when that directory exists (the make.fun harness), otherwise to a local `output/entry.txt` next to `main.py`. Before writing, the program asserts the gate conditions itself: UTF-8-encodable, a single line, not only whitespace, and 1–140 characters (the shipped line is 136). Running it twice produces byte-identical output.
 
 ## License
 

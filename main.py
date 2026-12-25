@@ -2,15 +2,18 @@
 """Write one punchy one-line excuse for being late to work.
 
 The excuse pairs a believable workplace snag (a badge that will not scan)
-with a specific, absurd proof of employment saved for the end of the line:
-only a real insider knows which meeting room smells like burnt popcorn.
+with an explicit demand to prove employment, then pays that setup off
+with the most useless insider knowledge imaginable, saved for the end:
+only a real employee knows which meeting room smells like burnt popcorn.
+The colon before the proof is the comic beat -- formal expectation on
+one side, absurdly specific office trivia on the other.
 """
 
 from pathlib import Path
 
 LINE = (
-    "Sorry I'm late — my badge wouldn't scan, so security let me in "
-    "only after I named the meeting room that smells like burnt popcorn."
+    "Sorry I'm late — my badge wouldn't scan, so security made me prove "
+    "I work here: I named the meeting room that smells like burnt popcorn."
 )
 
 
@@ -26,7 +29,9 @@ def output_path() -> Path:
 
 def main() -> None:
     # Gate checks, mirroring the sealed scorer: UTF-8 text, 1-140
-    # characters, not only whitespace, exactly one line.
+    # characters (the shipped line is 136), not only whitespace,
+    # exactly one line. Nothing may trail after the punchline, so the
+    # burnt-popcorn room stays the last thing the reader hits.
     assert 1 <= len(LINE) <= 140, f"excuse must be 1-140 chars, got {len(LINE)}"
     assert LINE.strip(), "excuse must not be only whitespace"
     assert "\n" not in LINE and "\r" not in LINE, "excuse must be one line"
